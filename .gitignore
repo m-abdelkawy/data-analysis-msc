@@ -226,3 +226,11 @@ __marimo__/
 .Rhistory
 .RData
 .Ruserdata
+
+# R graphics output & RMarkdown/Quarto build artifacts
+Rplots.pdf
+*_cache/
+*_files/
+
+# Local VS Code workspace state (keeps machine-specific paths out of Git)
+.vscode/

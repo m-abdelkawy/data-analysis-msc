@@ -14,7 +14,7 @@ library(dplyr)
 #==========================================================
 ## 1. Read the dataset
 #==========================================================
-fname <- "../datasets/customer_data_week1_updated.csv"
+fname <- "courses/ana505_data_mining/module1_intro/week1_intro/datasets/customer_data_week1_updated.csv"
 
 if (!file.exists(fname)) {
   stop(
