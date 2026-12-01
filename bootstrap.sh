@@ -1,3 +1,4 @@
+cat <<'EOF' > ~/dev/data-analysis-msc/bootstrap.sh
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -41,15 +42,6 @@ fi
   --name=data-analysis-msc \
   --display-name="Python (data-analysis-msc)"
 
-echo "=== 2. Restoring R renv environment ==="
-if command -v Rscript >/dev/null 2>&1; then
-  # Running from REPO_ROOT triggers .Rprofile -> renv/activate.R (auto-bootstraps renv)
-  Rscript -e 'renv::restore(prompt = FALSE)'
-
-  # Register Jupyter R kernel if IRkernel is installed in the restored environment
-  Rscript -e 'if (requireNamespace("IRkernel", quietly = TRUE)) IRkernel::installspec(user = TRUE)'
-else
-  echo "Warning: Rscript not found. Skipping R environment restore."
-fi
-
 echo "=== Setup complete ==="
+EOF
+chmod +x ~/dev/data-analysis-msc/bootstrap.sh
