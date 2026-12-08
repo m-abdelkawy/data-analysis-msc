@@ -1,0 +1,174 @@
+     lhs                       rhs                 support confidence coverage     lift count
+[1]  {Age=Middle_Aged,                                                                       
+      Income=High}          => {Spend=High}          0.070  0.7777778    0.090 2.356902    14
+[2]  {Age=Middle_Aged,                                                                       
+      Income=High,                                                                           
+      Satisfaction=High}    => {Spend=High}          0.050  0.7142857    0.070 2.164502    10
+[3]  {Channel=In-Store,                                                                      
+      Spend=High}           => {Age=Middle_Aged}     0.055  0.7333333    0.075 2.156863    11
+[4]  {Age=Middle_Aged,                                                                       
+      Channel=In-Store,                                                                      
+      Satisfaction=High}    => {Income=Medium}       0.050  0.7142857    0.070 2.132196    10
+[5]  {Age=Middle_Aged,                                                                       
+      Income=Medium,                                                                         
+      Satisfaction=High}    => {Channel=In-Store}    0.050  0.5882353    0.085 2.100840    10
+[6]  {Channel=In-Store,                                                                      
+      Income=Medium,                                                                         
+      Satisfaction=High}    => {Age=Middle_Aged}     0.050  0.6666667    0.075 1.960784    10
+[7]  {Age=Middle_Aged,                                                                       
+      Spend=Low}            => {Income=Medium}       0.060  0.6000000    0.100 1.791045    12
+[8]  {Age=Middle_Aged,                                                                       
+      Channel=In-Store}     => {Income=Medium}       0.065  0.5652174    0.115 1.687216    13
+[9]  {Age=Middle_Aged,                                                                       
+      Satisfaction=High,                                                                     
+      Spend=High}           => {Income=High}         0.050  0.5555556    0.090 1.683502    10
+[10] {Income=Medium,                                                                         
+      Satisfaction=Medium}  => {Spend=Low}           0.055  0.5500000    0.100 1.641791    11
+[11] {Channel=In-Store,                                                                      
+      Income=Medium}        => {Age=Middle_Aged}     0.065  0.5416667    0.120 1.593137    13
+[12] {Channel=Online,                                                                        
+      Satisfaction=High,                                                                     
+      Spend=High}           => {Income=High}         0.065  0.5200000    0.125 1.575758    13
+[13] {Channel=In-Store,                                                                      
+      Spend=Low}            => {Income=Medium}       0.050  0.5263158    0.095 1.571092    10
+[14] {Age=Middle_Aged,                                                                       
+      Spend=High}           => {Income=High}         0.070  0.5000000    0.140 1.515152    14
+[15] {Satisfaction=Medium,                                                                   
+      Spend=Low}            => {Income=Medium}       0.055  0.5000000    0.110 1.492537    11
+[16] {Income=High,                                                                           
+      Spend=Medium}         => {Age=Senior}          0.055  0.5000000    0.110 1.492537    11
+[17] {Age=Middle_Aged,                                                                       
+      Spend=Medium}         => {Income=Low}          0.050  0.5000000    0.100 1.492537    10
+[18] {Income=High,                                                                           
+      Satisfaction=High,                                                                     
+      Spend=High}           => {Age=Middle_Aged}     0.050  0.5000000    0.100 1.470588    10
+[19] {Satisfaction=Medium,                                                                   
+      Spend=High}           => {Channel=Online}      0.075  0.7894737    0.095 1.448576    15
+[20] {Income=High,                                                                           
+      Satisfaction=Medium}  => {Channel=Online}      0.055  0.7857143    0.070 1.441678    11
+[21] {Age=Senior,                                                                            
+      Spend=High}           => {Channel=Online}      0.070  0.7777778    0.090 1.427115    14
+[22] {Income=Low,                                                                            
+      Satisfaction=High,                                                                     
+      Spend=Low}            => {Channel=Online}      0.050  0.7692308    0.065 1.411433    10
+[23] {Age=Young,                                                                             
+      Satisfaction=Medium}  => {Channel=Online}      0.080  0.7272727    0.110 1.334445    16
+[24] {Income=Low,                                                                            
+      Spend=Low}            => {Channel=Online}      0.085  0.7083333    0.120 1.299694    17
+[25] {Age=Young,                                                                             
+      Spend=High}           => {Channel=Online}      0.070  0.7000000    0.100 1.284404    14
+[26] {Age=Middle_Aged,                                                                       
+      Income=High}          => {Satisfaction=High}   0.070  0.7777778    0.090 1.264679    14
+[27] {Income=High,                                                                           
+      Spend=Medium}         => {Satisfaction=High}   0.085  0.7727273    0.110 1.256467    17
+[28] {Age=Middle_Aged,                                                                       
+      Channel=In-Store,                                                                      
+      Income=Medium}        => {Satisfaction=High}   0.050  0.7692308    0.065 1.250782    10
+[29] {Age=Young,                                                                             
+      Spend=Medium}         => {Satisfaction=High}   0.080  0.7619048    0.105 1.238870    16
+[30] {Age=Young,                                                                             
+      Spend=Low}            => {Channel=Online}      0.080  0.6666667    0.120 1.223242    16
+[31] {Income=High,                                                                           
+      Spend=Low}            => {Channel=Online}      0.050  0.6666667    0.075 1.223242    10
+[32] {Income=High,                                                                           
+      Spend=High}           => {Channel=Online}      0.095  0.6551724    0.145 1.202151    19
+[33] {Age=Senior,                                                                            
+      Satisfaction=High}    => {Channel=Online}      0.130  0.6500000    0.200 1.192661    26
+[34] {Income=High,                                                                           
+      Satisfaction=High,                                                                     
+      Spend=High}           => {Channel=Online}      0.065  0.6500000    0.100 1.192661    13
+[35] {Age=Senior,                                                                            
+      Income=Medium}        => {Channel=Online}      0.055  0.6470588    0.085 1.187264    11
+[36] {Channel=In-Store,                                                                      
+      Spend=Medium}         => {Satisfaction=High}   0.080  0.7272727    0.110 1.182557    16
+[37] {Income=Medium,                                                                         
+      Spend=High}           => {Satisfaction=High}   0.065  0.7222222    0.090 1.174345    13
+[38] {Satisfaction=High,                                                                     
+      Spend=Low}            => {Channel=Online}      0.115  0.6388889    0.180 1.172273    23
+[39] {Age=Middle_Aged,                                                                       
+      Income=High,                                                                           
+      Spend=High}           => {Satisfaction=High}   0.050  0.7142857    0.070 1.161440    10
+[40] {Income=High}          => {Satisfaction=High}   0.235  0.7121212    0.330 1.157921    47
+[41] {Age=Middle_Aged,                                                                       
+      Channel=Online}       => {Satisfaction=High}   0.110  0.7096774    0.155 1.153947    22
+[42] {Age=Young,                                                                             
+      Income=High}          => {Satisfaction=High}   0.085  0.7083333    0.120 1.151762    17
+[43] {Age=Young,                                                                             
+      Income=High}          => {Channel=Online}      0.075  0.6250000    0.120 1.146789    15
+[44] {Age=Senior,                                                                            
+      Income=High}          => {Channel=Online}      0.075  0.6250000    0.120 1.146789    15
+[45] {Age=Senior,                                                                            
+      Income=High,                                                                           
+      Satisfaction=High}    => {Channel=Online}      0.050  0.6250000    0.080 1.146789    10
+[46] {Age=Middle_Aged,                                                                       
+      Spend=Medium}         => {Satisfaction=High}   0.070  0.7000000    0.100 1.138211    14
+[47] {Age=Senior}           => {Channel=Online}      0.205  0.6119403    0.335 1.122826    41
+[48] {Income=High,                                                                           
+      Spend=High}           => {Satisfaction=High}   0.100  0.6896552    0.145 1.121391    20
+[49] {Channel=Online,                                                                        
+      Spend=Medium}         => {Satisfaction=High}   0.100  0.6896552    0.145 1.121391    20
+[50] {Age=Senior,                                                                            
+      Satisfaction=Medium}  => {Channel=Online}      0.055  0.6111111    0.090 1.121305    11
+[51] {Age=Young,                                                                             
+      Income=Low}           => {Channel=Online}      0.055  0.6111111    0.090 1.121305    11
+[52] {Income=Medium,                                                                         
+      Spend=High}           => {Channel=Online}      0.055  0.6111111    0.090 1.121305    11
+[53] {Channel=In-Store,                                                                      
+      Income=High}          => {Satisfaction=High}   0.055  0.6875000    0.080 1.117886    11
+[54] {Age=Senior,                                                                            
+      Spend=Low}            => {Channel=Online}      0.070  0.6086957    0.115 1.116873    14
+[55] {Age=Young,                                                                             
+      Channel=In-Store}     => {Satisfaction=High}   0.065  0.6842105    0.095 1.112537    13
+[56] {Channel=Online,                                                                        
+      Income=High,                                                                           
+      Spend=High}           => {Satisfaction=High}   0.065  0.6842105    0.095 1.112537    13
+[57] {Income=High}          => {Channel=Online}      0.200  0.6060606    0.330 1.112038    40
+[58] {Spend=High}           => {Channel=Online}      0.200  0.6060606    0.330 1.112038    40
+[59] {Channel=Online,                                                                        
+      Income=High}          => {Satisfaction=High}   0.135  0.6750000    0.200 1.097561    27
+[60] {Spend=Low}            => {Channel=Online}      0.200  0.5970149    0.335 1.095440    40
+[61] {Satisfaction=High,                                                                     
+      Spend=High}           => {Channel=Online}      0.125  0.5952381    0.210 1.092180    25
+[62] {Spend=Medium}         => {Satisfaction=High}   0.225  0.6716418    0.335 1.092100    45
+[63] {Satisfaction=Medium,                                                                   
+      Spend=Low}            => {Channel=Online}      0.065  0.5909091    0.110 1.084237    13
+[64] {Age=Young,                                                                             
+      Income=Low}           => {Satisfaction=High}   0.060  0.6666667    0.090 1.084011    12
+[65] {Income=High,                                                                           
+      Spend=Low}            => {Satisfaction=High}   0.050  0.6666667    0.075 1.084011    10
+[66] {Age=Senior,                                                                            
+      Income=High}          => {Satisfaction=High}   0.080  0.6666667    0.120 1.084011    16
+[67] {Age=Senior,                                                                            
+      Spend=High}           => {Satisfaction=High}   0.060  0.6666667    0.090 1.084011    12
+[68] {Age=Senior,                                                                            
+      Channel=Online,                                                                        
+      Income=High}          => {Satisfaction=High}   0.050  0.6666667    0.075 1.084011    10
+[69] {Satisfaction=Medium}  => {Channel=Online}      0.170  0.5862069    0.290 1.075609    34
+[70] {Age=Senior,                                                                            
+      Income=Low}           => {Channel=Online}      0.075  0.5769231    0.130 1.058574    15
+[71] {Income=High,                                                                           
+      Satisfaction=High}    => {Channel=Online}      0.135  0.5744681    0.235 1.054070    27
+[72] {Age=Middle_Aged,                                                                       
+      Spend=High}           => {Satisfaction=High}   0.090  0.6428571    0.140 1.045296    18
+[73] {Age=Young}            => {Channel=Online}      0.185  0.5692308    0.325 1.044460    37
+[74] {Income=Low,                                                                            
+      Satisfaction=High}    => {Channel=Online}      0.105  0.5675676    0.185 1.041408    21
+[75] {Spend=High}           => {Satisfaction=High}   0.210  0.6363636    0.330 1.034738    42
+[76] {Age=Senior,                                                                            
+      Channel=Online}       => {Satisfaction=High}   0.130  0.6341463    0.205 1.031132    26
+[77] {Age=Young}            => {Satisfaction=High}   0.205  0.6307692    0.325 1.025641    41
+[78] {Age=Middle_Aged,                                                                       
+      Income=Medium}        => {Satisfaction=High}   0.085  0.6296296    0.135 1.023788    17
+[79] {Age=Middle_Aged,                                                                       
+      Income=High}          => {Channel=Online}      0.050  0.5555556    0.090 1.019368    10
+[80] {Channel=In-Store,                                                                      
+      Income=Medium}        => {Satisfaction=High}   0.075  0.6250000    0.120 1.016260    15
+[81] {Channel=Online,                                                                        
+      Spend=High}           => {Satisfaction=High}   0.125  0.6250000    0.200 1.016260    25
+[82] {Income=Low,                                                                            
+      Spend=Medium}         => {Satisfaction=High}   0.075  0.6250000    0.120 1.016260    15
+[83] {Channel=Online}       => {Satisfaction=High}   0.340  0.6238532    0.545 1.014395    68
+[84] {Satisfaction=High}    => {Channel=Online}      0.340  0.5528455    0.615 1.014395    68
+[85] {Income=Medium,                                                                         
+      Spend=Medium}         => {Satisfaction=High}   0.065  0.6190476    0.105 1.006581    13
+[86] {Age=Middle_Aged}      => {Satisfaction=High}   0.210  0.6176471    0.340 1.004304    42
